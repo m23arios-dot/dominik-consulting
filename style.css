@@ -128,3 +128,11 @@ body.home .brand img{width:clamp(54px,18vw,86px);height:clamp(54px,18vw,86px)}
 /* v18: no external frame around the actual video */
 #film.about-film:has(>video){display:block!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:hidden!important;}
 #film.about-film>video{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;margin:0!important;padding:0!important;border:0!important;object-fit:contain!important;}
+
+/* Contact form: consistent light appearance on mobile and desktop */
+@media (max-width: 760px) {
+  .contact-panel { background: #fff; color: #142133; border: 1px solid #c5a059; }
+  .contact-panel input, .contact-panel select, .contact-panel textarea { background: #fff; color: #142133; border: 1px solid #b9bfc8; }
+  .contact-panel textarea::placeholder { color: #737b85; }
+  .contact-panel a, .contact-panel #form-status { color: #142133; }
+}
