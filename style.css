@@ -120,3 +120,8 @@ body.home .hero h1{font-size:clamp(19px,6vw,36px);max-width:57%;line-height:1.04
 body.home .hero .play{grid-template-columns:minmax(0,53fr) minmax(0,47fr);gap:12px;white-space:normal;max-width:100%;margin-top:14px;padding:0;border:0}body.home .hero .play>span{min-width:0;white-space:normal;overflow-wrap:break-word}body.home .hero .play>span:last-child{padding-left:10px}body.home .hero .play b{font-size:clamp(14px,4vw,22px)}body.home .hero .play br{display:initial!important}body.home .hero .gold{width:65%;max-width:65%;font-size:clamp(11px,3.2vw,18px)}
 body.home .brand img{width:clamp(54px,18vw,86px);height:clamp(54px,18vw,86px)}
 }
+
+/* Film: frame follows the intrinsic video dimensions, without padding. */
+.inner .about-film{width:100%;max-width:900px;height:auto;aspect-ratio:auto;padding:0;display:block;background:transparent;border:0;border-radius:8px;overflow:hidden;}
+.inner .about-film video{display:block;width:100%;max-width:none;height:auto;aspect-ratio:auto;object-fit:contain;margin:0;padding:0;border:0;border-radius:8px;background:#101b2a;}
+.inner .about-film:has(>p){aspect-ratio:16/9;display:grid;place-items:center;background:#142133;}
