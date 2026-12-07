@@ -125,3 +125,6 @@ body.home .brand img{width:clamp(54px,18vw,86px);height:clamp(54px,18vw,86px)}
 .inner .about-film{width:100%;max-width:900px;height:auto;aspect-ratio:auto;padding:0;display:block;background:transparent;border:0;border-radius:8px;overflow:hidden;}
 .inner .about-film video{display:block;width:100%;max-width:none;height:auto;aspect-ratio:auto;object-fit:contain;margin:0;padding:0;border:0;border-radius:8px;background:#101b2a;}
 .inner .about-film:has(>p){aspect-ratio:16/9;display:grid;place-items:center;background:#142133;}
+/* v18: no external frame around the actual video */
+#film.about-film:has(>video){display:block!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:hidden!important;}
+#film.about-film>video{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;margin:0!important;padding:0!important;border:0!important;object-fit:contain!important;}
